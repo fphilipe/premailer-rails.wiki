@@ -6,3 +6,4 @@
 - improve assets loading [[#50](/fphilipe/premailer-rails3/issues/50), [#55](/fphilipe/premailer-rails3/issues/55)]
 - add proper support for attachments [[#21](/fphilipe/premailer-rails3/issues/21), [#51](/fphilipe/premailer-rails3/issues/51)]
 - prevent loading of external stylesheets by premailer by removing link tags [[#48](/fphilipe/premailer-rails3/issues/48)]
+- create documentation
